@@ -1,0 +1,15 @@
+# Archivos del sistema y editores
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Artefactos locales si se añaden en el futuro
+node_modules/
+dist/
+build/
+.env
+.env.*
