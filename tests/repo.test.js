@@ -66,3 +66,11 @@ test('CITATION.cff y README respetan la autoría exacta y la licencia', () => {
 test('la CSS respeta el atributo hidden (los controles ocultos por modo no deben verse)', () => {
   assert.ok(/\[hidden\]\s*\{\s*display:\s*none\s*!important/.test(read('css/styles.css')));
 });
+
+test('el DOI de Zenodo es el mismo en CITATION.cff, README (insignia, texto y BibTeX)', () => {
+  const doi = /^doi:\s*(10\.5281\/zenodo\.\d+)\s*$/m.exec(read('CITATION.cff'));
+  assert.ok(doi, 'CITATION.cff sin doi');
+  const readme = read('README.md');
+  assert.equal((readme.match(new RegExp(doi[1].replace(/[./]/g, '\\$&'), 'g')) || []).length >= 4, true, 'el DOI debe aparecer en insignia, enlace, texto y BibTeX');
+  assert.ok(readme.includes(`doi     = {${doi[1]}}`));
+});

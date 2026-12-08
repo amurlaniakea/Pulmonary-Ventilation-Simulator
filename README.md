@@ -2,6 +2,7 @@
 
 [![CI](https://github.com/amurlaniakea/Pulmonary-Ventilation-Simulator/actions/workflows/ci.yml/badge.svg)](https://github.com/amurlaniakea/Pulmonary-Ventilation-Simulator/actions/workflows/ci.yml)
 [![Licencia: AGPL-3.0-or-later](https://img.shields.io/badge/licencia-AGPL--3.0--or--later-blue.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24965497.svg)](https://doi.org/10.5281/zenodo.24965497)
 
 **Simulador interactivo de mecánica respiratoria para docencia de fisiología y medicina.** Un pulmón y una pared torácica en serie, con vía aérea resistiva, respiran en tiempo real delante de ti: ves moverse las costillas, el diafragma y el pulmón, y lees a la vez las presiones alveolar, pleural y transpulmonar, el flujo y el volumen como en el monitor de un ventilador.
 
@@ -94,7 +95,7 @@ Modelo lineal de un compartimento con la pared torácica en serie. No incluye cu
 
 ## Cómo citar
 
-Los metadatos están en [CITATION.cff](CITATION.cff) (GitHub ofrece «Cite this repository»). BibTeX:
+DOI: [`10.5281/zenodo.24965497`](https://doi.org/10.5281/zenodo.24965497). Los metadatos están en [CITATION.cff](CITATION.cff) (GitHub ofrece «Cite this repository»). BibTeX:
 
 ```bibtex
 @software{sordo_pulmonary_ventilation_simulator_2026,
@@ -102,6 +103,7 @@ Los metadatos están en [CITATION.cff](CITATION.cff) (GitHub ofrece «Cite this 
   title   = {Pulmonary Ventilation Simulator},
   year    = {2026},
   version = {0.2.0},
+  doi     = {10.5281/zenodo.24965497},
   url     = {https://github.com/amurlaniakea/Pulmonary-Ventilation-Simulator},
   license = {AGPL-3.0-or-later}
 }

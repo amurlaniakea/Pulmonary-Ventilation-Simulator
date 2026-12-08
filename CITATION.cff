@@ -5,6 +5,7 @@ type: software
 version: 0.2.0
 date-released: 2026-12-08
 license: AGPL-3.0-or-later
+doi: 10.5281/zenodo.24965497
 repository-code: "https://github.com/amurlaniakea/Pulmonary-Ventilation-Simulator"
 url: "https://amurlaniakea.github.io/Pulmonary-Ventilation-Simulator/"
 authors:
