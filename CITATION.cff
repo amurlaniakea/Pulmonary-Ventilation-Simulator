@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Si usas este software en docencia o investigación, cítalo con estos metadatos."
+title: "Pulmonary Ventilation Simulator"
+type: software
+version: 0.2.0
+date-released: 2026-12-08
+license: AGPL-3.0-or-later
+repository-code: "https://github.com/amurlaniakea/Pulmonary-Ventilation-Simulator"
+url: "https://amurlaniakea.github.io/Pulmonary-Ventilation-Simulator/"
+authors:
+  - family-names: "Sordo Martínez"
+    given-names: "Pedro"
+    email: amurlaniakea@gmail.com
+abstract: >-
+  Simulador educativo de mecánica respiratoria de un compartimento con pared torácica en serie:
+  distensibilidad, resistencia, presiones alveolar, pleural y transpulmonar, lazos presión-volumen y
+  flujo-volumen, PEEP intrínseca y ley de Boyle con glotis cerrada. Interfaz en español, inglés y francés,
+  sin dependencias externas.
+keywords:
+  - respiratory mechanics
+  - medical education
+  - physiology
+  - compliance
+  - pressure-volume loop
+  - mechanical ventilation
