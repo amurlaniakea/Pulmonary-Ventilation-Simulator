@@ -115,6 +115,12 @@ DOI: [`10.5281/zenodo.24965497`](https://doi.org/10.5281/zenodo.24965497). Los m
 
 ---
 
+## 📧 Contacto
+
+- **Autor:** Pedro Sordo Martínez
+- **Email:** amurlaniakea@gmail.com
+- **DEV Blog:** [MagoPredator](https://dev.to/magopredator)
+
 *Tecnósfera al servicio de la Biósfera.* · *La Paz Es El Camino.*
 
 © 2026 Pedro Sordo Martínez · **MagoPredator** SPAIN
